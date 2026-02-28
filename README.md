@@ -1,31 +1,32 @@
 # ImpositionDOFK
+
 VBA-based tax management automation tool developed to optimize administrative workflows in a public tax office.
 
-🏛 Project Context
+### 🏛 Project Context
 
 In the tax administration, businesses are subject to different tax regimes:
 
-Real Regime (Réel Sans TVA / Réel avec TVA)
+- Real Regime (Réel Sans TVA / Réel avec TVA)
 
-TPU – Taxe Professionnelle Unique (Forfaitaire / Déclarative)
+- TPU – Taxe Professionnelle Unique (Forfaitaire / Déclarative)
 
-Property Tax (Foncier)
+- Property Tax (Foncier)
 
-Other specific local taxes
+- Other specific local taxes
 
-Previously, tax officers had to:
+**Previously, tax officers had to:**
 
-Manually duplicate a predefined taxation form for each taxpayer
+- Manually duplicate a predefined taxation form for each taxpayer
 
-Enter all taxpayer data manually
+- Enter all taxpayer data manually
 
-Calculate totals using a calculator
+- Calculate totals using a calculator
 
-Print each document for signature
+- Print each document for signature
 
-Store files without structured data
+- Store files without structured data
 
-This resulted in:
+**This resulted in:**
 
 ❌ Time-consuming repetitive work
 
@@ -41,51 +42,50 @@ This resulted in:
 
 ### 🚀 Solution Developed
 
-I designed and implemented ImpositionDOFK, a VBA-based automation tool to digitize and optimize the taxation workflow.
+I designed and implemented **ImpositionDOFK**, a VBA-based automation tool to digitize and optimize the taxation workflow.
 
 🔹 Core Improvements
 
-✔ Centralized taxpayer database
-✔ Automated generation of taxation sheets
-✔ Automated tax calculations
-✔ Dynamic selection of tax regime
-✔ Integrated property tax management
-✔ Structured TVA (VAT) profile per taxpayer
-✔ Multi-year TVA declaration tracking
-✔ Identification of active vs inactive taxpayers
-✔ Dashboard for tax monitoring
+✔ Centralized taxpayer database <br>
+✔ Automated generation of taxation sheets <br>
+✔ Automated tax calculations <br>
+✔ Dynamic selection of tax regime <br>
+✔ Integrated property tax management <br>
+✔ Structured TVA (VAT) profile per taxpayer <br>
+✔ Multi-year TVA declaration tracking <br>
+✔ Identification of active vs inactive taxpayers <br>
+✔ Dashboard for tax monitoring <br>
 
 📈 TVA Monitoring System
 
-A dedicated TVA profile was created for each taxpayer:
+A dedicated TVA profile can be generated for each taxpayer:
 
-Historical VAT declarations
+- Historical VAT declarations
 
-Declaration consistency tracking
+- Declaration consistency tracking
 
-Multi-year comparison
+- Multi-year comparison
 
-Activity status monitoring
+- Activity status monitoring
 
 This allowed better compliance tracking and faster verification.
 
-📊 Impact
+### 📊 Impact
 
-Significant reduction in manual workload
+- Significant reduction in manual workload
 
-Improved calculation reliability
+- Improved calculation reliability
 
-Centralized and structured data
+- Centralized and structured data
 
-Enabled tax data analysis (total imposition, regime distribution, activity status)
+- Enabled tax data analysis (total imposition, regime distribution, activity status)
 
-Improved transparency of administrative processes
+- Improved transparency of administrative processes
 
-🛠 Technologies Used
+### 🛠 Technologies Used
 
 📔 Microsoft Excel
 
 📔 VBA (Visual Basic for Applications)
 
 📔 Google Sheet and Google Sheet API
-
